@@ -100,8 +100,8 @@ hr {
         <div>
           <p>{{ item.title }}</p>
 
-          <p v-if="item.title === 'Phone number'" class="hint">
-            {{ item.title === "Phone number" ? "(+7 985 198 56 77)" : "" }}
+          <p v-if="item.inputType === 'tel'" class="hint">
+            (+7 985 198 56 77)
           </p>
         </div>
 
