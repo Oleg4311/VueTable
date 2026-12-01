@@ -21,7 +21,7 @@ body {
 </style>
 
 <template>
-  <div id="app">
+  <div>
     <AppLayout tableData="tableData" />
   </div>
 </template>

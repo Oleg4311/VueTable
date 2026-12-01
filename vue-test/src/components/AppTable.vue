@@ -68,18 +68,17 @@
       {{ header.title }}
     </div>
 
-    <template v-for="(row) in tableBody">
-      <div
-        v-for="(cell, key, index) in row"
-        v-bind:class="
-          !index ? 'table-body-cell table-body-cell-colored' : 'table-body-cell'
-        "
-        :key="cell.id"
-        v-if="!hiddenParameters.includes(key)"
-      >
-
-        <div>{{ cell }}</div>
-      </div>
+    <template v-for="row in tableBody" :key="row.id">
+      <template v-for="(cell, key, index) in row" :key="key">
+        <div
+          v-if="!hiddenParameters.includes(key)"
+          :class="
+            !index ? 'table-body-cell table-body-cell-colored' : 'table-body-cell'
+          "
+        >
+          <div>{{ cell }}</div>
+        </div>
+      </template>
     </template>
   </div>
 </template>
