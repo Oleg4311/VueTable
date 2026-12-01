@@ -148,6 +148,7 @@ hr {
 <script>
 export default {
   name: 'AppForm',
+  emits: ['submit', 'hideForm'],
   props: {
     tableHeader: {
       type: Array

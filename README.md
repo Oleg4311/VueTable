@@ -1,4 +1,4 @@
-# Таблица пользователей на Vue 2
+# Таблица пользователей на Vue
 
 Небольшой учебный проект, 26 марта 2023 (по дате коммита). В репозитории один коммит, сделанный Олегом ([Oleg4311](https://github.com/Oleg4311)), full-stack разработчиком.
 
@@ -10,27 +10,25 @@
 
 ## Стек
 
-Vue 2.5, webpack 3 (шаблон vue-cli), Babel 6, ESLint.
+Vue 3, Vite. Изначально проект был на Vue 2.5 и webpack 3.
 
 ## Запуск
 
-Проект рассчитан на старый webpack: используйте Node.js 16.
+Нужен Node.js 22.12 или новее.
 
 ```bash
 cd vue-test
-npm ci --ignore-scripts
+npm ci
 npm run dev       # http://localhost:8080
 npm run build     # сборка в vue-test/dist
 ```
-
-На Node.js 17 и новее перед запуском задайте `NODE_OPTIONS=--openssl-legacy-provider`.
 
 ## Ограничения
 
 - Выбранный начальник сохраняется, но иерархия в таблице не показывается: заготовка для неё в коде не доделана.
 - Пометка колонок «сортируемая» есть в данных, самой сортировки нет.
 - Редактирования и удаления записей нет; сервера нет. Начальные записи в таблице вымышленные примеры.
-- Тестов нет. Vue 2, webpack 3 и Babel 6 больше не поддерживаются; зависимости не обновлялись.
+- Тестов нет.
 
 ## Доработки (2026)
 
@@ -38,4 +36,4 @@ npm run build     # сборка в vue-test/dist
 
 ## English
 
-A small 2023 learning project: a Vue 2 user table with an add-user form persisted to `localStorage`. Run it with Node.js 16: `cd vue-test && npm ci --ignore-scripts && npm run dev`. The manager hierarchy and sorting are not implemented. In 2026, the phone format hint was fixed and a build-only CI was added.
+A small 2023 learning project: a Vue user table with an add-user form persisted to `localStorage`. Run it with `cd vue-test && npm ci && npm run dev`. Later moved from Vue 2 and webpack 3 to Vue 3 and Vite. The manager hierarchy and sorting are not implemented. In 2026, the phone format hint was fixed and a build-only CI was added.
